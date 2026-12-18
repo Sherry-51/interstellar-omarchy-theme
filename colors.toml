@@ -1,0 +1,46 @@
+# ============================================================
+# INTERSTELLAR — piano-black void, Gargantua amber,
+# Endurance hull white, and cold water-planet blue.
+# ============================================================
+
+mode = "dark"
+
+# Core accents
+accent = "#e8a54b"
+selection = "#203243"
+muted = "#758491"
+
+# Surfaces: the void beyond the Endurance
+background = "#070a0f"
+dark_background = "#04060a"
+darker_background = "#020406"
+lighter_background = "#121a24"
+
+# Type: starlight on a white hull
+foreground = "#ece7dd"
+dark_foreground = "#8293a3"
+light_foreground = "#cfd4d6"
+bright_foreground = "#fffdf6"
+
+# Terminal palette
+red = "#ff756b"
+yellow = "#ecc46a"
+orange = "#f0944a"
+green = "#7fca9a"
+cyan = "#6dcbd6"
+blue = "#71a8df"
+magenta = "#c79bdb"
+brown = "#9b7653"
+
+bright_red = "#ff9790"
+bright_yellow = "#f7d98f"
+bright_green = "#a2dfb7"
+bright_cyan = "#93e0e8"
+bright_blue = "#9bc3ee"
+bright_magenta = "#ddb9ec"
+
+# Hyprland window chrome: Gargantua amber into water-planet blue
+hyprland_active_border = "rgba(e8a54bee) rgba(71a8dfdd) 135deg"
+hyprland_inactive_border = "rgba(3c4a58aa)"
+active_border_color = "#e8a54b"
+active_tab_background = "#e8a54b"
